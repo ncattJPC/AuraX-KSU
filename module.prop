@@ -1,0 +1,6 @@
+id=aura_x
+name=AuraX Engine
+version=v1.0.0
+versionCode=100
+author=logically
+description=Balanced Full Blur, UI polish & performance suite for KernelSU. Auto-detects One UI, HyperOS/MIUI, and AOSP with offline WebUI, 4 live profiles, anti-bootloop protection, and CLI (aurax).

@@ -1,0 +1,15 @@
+#!/system/bin/sh
+# AuraX Engine CLI wrapper (run via: su -c aurax)
+
+MODDIR="/data/adb/modules/aura_x"
+if [ ! -f "$MODDIR/scripts/cli.sh" ]; then
+  echo "AuraX Engine module not found at $MODDIR"
+  exit 1
+fi
+
+if [ "$(id -u)" != "0" ]; then
+  echo "Please run as root: su -c 'aurax $*'"
+  exit 1
+fi
+
+exec sh "$MODDIR/scripts/cli.sh" "$@"
